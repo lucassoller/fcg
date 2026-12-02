@@ -1,7 +1,7 @@
 # Futebol
 Você como jogador de futebol deve evitar os obstáculos e adversários para chegar até a área do penalti e realizar aquele gol que ficará marcado na sua carreira.
 #
-Trabalho desenvolvido para a cadeira de Fundamentos de Computação Gráfica - 2024/1.
+Trabalho desenvolvido para a cadeira de Fundamentos de Computação Gráfica - 2024/1 - UFRGS
 ### Tela inicial do jogo
 ![image](https://github.com/user-attachments/assets/50a0d3e1-2556-4fd6-b433-f3bcb8f6a9e9)
 ### Jogador realizou um gol
